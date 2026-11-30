@@ -1,0 +1,13 @@
+{
+  "java" : "21.0.8",
+  "os" : "Windows 10",
+  "processors" : 12,
+  "maxHeapBytes" : 4227858432,
+  "mysql" : "8.0.43",
+  "shopRows" : 15,
+  "consumerConcurrency" : 8,
+  "prefetch" : 20,
+  "mysqlPoolMaximum" : 10,
+  "redisPort" : 16379,
+  "rabbitPort" : 15673
+}

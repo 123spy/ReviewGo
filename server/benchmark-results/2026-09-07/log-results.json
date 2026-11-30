@@ -1,0 +1,67 @@
+[ {
+  "samplingPercent" : 100,
+  "failurePercent" : 0,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 40000,
+  "writtenEvents" : 40000,
+  "retainedRoots" : 10000,
+  "retainedFailedRoots" : 0,
+  "fileBytes" : 12944601,
+  "asyncDroppedEvents" : 0
+}, {
+  "samplingPercent" : 50,
+  "failurePercent" : 0,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 20076,
+  "writtenEvents" : 20076,
+  "retainedRoots" : 5019,
+  "retainedFailedRoots" : 0,
+  "fileBytes" : 6495444,
+  "asyncDroppedEvents" : 0
+}, {
+  "samplingPercent" : 10,
+  "failurePercent" : 0,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 4196,
+  "writtenEvents" : 4196,
+  "retainedRoots" : 1049,
+  "retainedFailedRoots" : 0,
+  "fileBytes" : 1361696,
+  "asyncDroppedEvents" : 0
+}, {
+  "samplingPercent" : 100,
+  "failurePercent" : 5,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 40000,
+  "writtenEvents" : 40000,
+  "retainedRoots" : 10000,
+  "retainedFailedRoots" : 500,
+  "fileBytes" : 12971260,
+  "asyncDroppedEvents" : 0
+}, {
+  "samplingPercent" : 50,
+  "failurePercent" : 5,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 21136,
+  "writtenEvents" : 21136,
+  "retainedRoots" : 5284,
+  "retainedFailedRoots" : 500,
+  "fileBytes" : 6876292,
+  "asyncDroppedEvents" : 0
+}, {
+  "samplingPercent" : 10,
+  "failurePercent" : 5,
+  "generatedTraces" : 10000,
+  "eventsPerTrace" : 4,
+  "expectedEventsAfterSampling" : 5968,
+  "writtenEvents" : 5968,
+  "retainedRoots" : 1492,
+  "retainedFailedRoots" : 500,
+  "fileBytes" : 1970120,
+  "asyncDroppedEvents" : 0
+} ]

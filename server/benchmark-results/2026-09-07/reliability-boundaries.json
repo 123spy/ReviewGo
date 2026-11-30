@@ -1,0 +1,7 @@
+{
+  "ordersCreated" : 2,
+  "sameBusinessEventDifferentMessageIds" : 2,
+  "ordersForProcessingRecord" : 0,
+  "redeliveryObserved" : true,
+  "preexistingProcessingRecord" : 1
+}
