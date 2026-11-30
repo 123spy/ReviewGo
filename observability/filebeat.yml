@@ -1,0 +1,47 @@
+# 去哪评链路日志采集配置（Filebeat 9.x）
+# 启动前设置 ELASTICSEARCH_PASSWORD；路径都可以用同名环境变量覆盖。
+
+filebeat.inputs:
+  - type: filestream
+    id: dianping-trace-json
+    enabled: true
+    paths:
+      - ${TRACE_LOG_PATH:D:/poroject/去哪评/server/logs/dianping-server/trace.json.log}
+      - ${TRACE_ROLLED_LOG_PATH:D:/poroject/去哪评/server/logs/dianping-server/trace.*.json.log}
+    parsers:
+      - ndjson:
+          target: ""
+          add_error_key: true
+          overwrite_keys: true
+
+processors:
+  - drop_fields:
+      fields: ["agent", "ecs", "input", "log.offset"]
+      ignore_missing: true
+
+output.elasticsearch:
+  hosts: ["${ELASTICSEARCH_URL:https://localhost:9200}"]
+  username: "${ELASTICSEARCH_USERNAME:elastic}"
+  password: "${ELASTICSEARCH_PASSWORD}"
+  ssl.certificate_authorities:
+    - ${ELASTICSEARCH_CA:D:/software/Elasticsearch/elasticsearch-9.3.1/config/certs/http_ca.crt}
+  index: "dianping-trace-%{+yyyy.MM.dd}"
+  bulk_max_size: 1000
+  worker: 2
+
+setup.ilm.enabled: false
+setup.template.enabled: true
+setup.template.name: "dianping-trace"
+setup.template.pattern: "dianping-trace-*"
+setup.template.settings:
+  index.number_of_shards: 1
+  index.number_of_replicas: 0
+  index.refresh_interval: "2s"
+
+logging.level: info
+logging.to_files: true
+logging.files:
+  path: ${FILEBEAT_LOG_PATH:D:/poroject/去哪评/observability/filebeat-logs}
+  name: filebeat
+  keepfiles: 7
+  permissions: 0640

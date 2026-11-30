@@ -1,0 +1,151 @@
+.wx-app {
+  --wx-shell-width: min(100vw, 430px);
+  --wx-bg: linear-gradient(180deg, #fbfbfd 0%, #f2f5fb 48%, #eef2f8 100%);
+  --wx-card: rgba(255, 255, 255, 0.96);
+  --wx-card-soft: rgba(246, 249, 255, 0.92);
+  --wx-text: #10131a;
+  --wx-text-soft: #5b6472;
+  --wx-text-muted: #8a93a3;
+  --wx-line: rgba(26, 34, 48, 0.08);
+  --wx-primary: #ff6b35;
+  --wx-primary-deep: #e24f1d;
+  --wx-secondary: #0f766e;
+  --wx-accent: #3578ff;
+  --wx-radius-xl: 30px;
+  --wx-radius-lg: 24px;
+  --wx-radius-md: 18px;
+  --wx-radius-sm: 14px;
+  --wx-shadow: 0 22px 50px rgba(21, 29, 41, 0.12);
+}
+
+.wx-device-page {
+  min-height: 100vh;
+  padding: 18px 14px 32px;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(255, 174, 94, 0.22), transparent 28%),
+    radial-gradient(circle at 100% 10%, rgba(53, 120, 255, 0.16), transparent 26%),
+    linear-gradient(180deg, #f6f7fb 0%, #e9eef7 100%);
+}
+
+.wx-shell {
+  position: relative;
+  width: var(--wx-shell-width);
+  min-height: calc(100vh - 36px);
+  margin: 0 auto;
+  border-radius: 38px;
+  background: var(--wx-bg);
+  box-shadow: 0 0 0 10px #141922, 0 40px 100px rgba(15, 23, 37, 0.34);
+  overflow: hidden;
+}
+
+.wx-shell::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 132px;
+  height: 28px;
+  border-radius: 999px;
+  background: #151922;
+  z-index: 5;
+}
+
+.wx-shell__body {
+  position: relative;
+  min-height: calc(100vh - 36px);
+  padding: 54px 0 96px;
+}
+
+.wx-page {
+  display: grid;
+  gap: 18px;
+  padding: 0 16px 20px;
+}
+
+.wx-card {
+  border-radius: var(--wx-radius-lg);
+  background: var(--wx-card);
+  border: 1px solid var(--wx-line);
+  box-shadow: var(--wx-shadow);
+}
+
+.wx-soft-card {
+  border-radius: var(--wx-radius-md);
+  background: var(--wx-card-soft);
+  border: 1px solid rgba(26, 34, 48, 0.06);
+}
+
+.wx-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(26, 34, 48, 0.06);
+  color: var(--wx-text-soft);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.wx-section-title {
+  margin: 0;
+  color: var(--wx-text);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.wx-section-copy {
+  margin: 6px 0 0;
+  color: var(--wx-text-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.wx-scroll-x {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.wx-scroll-x::-webkit-scrollbar {
+  display: none;
+}
+
+.wx-safe-button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--wx-primary), #ff8949);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+}
+
+.wx-empty {
+  padding: 34px 18px;
+  text-align: center;
+  color: var(--wx-text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .wx-device-page {
+    padding: 0;
+  }
+
+  .wx-shell {
+    width: 100vw;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .wx-shell__body {
+    min-height: 100vh;
+  }
+}

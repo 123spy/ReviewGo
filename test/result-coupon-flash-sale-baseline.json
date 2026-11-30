@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "label": "coupon-flash-sale-baseline",
+    "coupon_id": 1,
+    "shop_id": 1,
+    "initial_stock": 101,
+    "final_stock": 101,
+    "initial_order_total": -1,
+    "final_order_total": -1,
+    "total_requests": 201,
+    "success_requests": 0,
+    "failed_requests": 201,
+    "avg_ms": 1118.931074624427,
+    "p50_ms": 1061.1292000394315,
+    "p95_ms": 1867.7732001524419,
+    "p99_ms": 1958.5486000869423,
+    "max_ms": 1959.602399962023,
+    "min_ms": 626.6946999821812,
+    "throughput_rps": 97.29441182508292,
+    "duration_s": 2.0658946000039577
+  },
+  "params": {
+    "base_url": "http://127.0.0.1:8080",
+    "context_path": "/api",
+    "coupon_id": 1,
+    "concurrency": 200,
+    "requests": null,
+    "extra_requests": 100,
+    "max_users": 400,
+    "timeout": 5.0,
+    "label": "coupon-flash-sale-baseline"
+  },
+  "errors": [
+    {
+      "user_account": "stress_user_00057",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 636.2262999173254,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "wugang",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 634.3130997847766,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "zhangsan",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 626.6946999821812,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "liuwei",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 637.6500998158008,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "guojing",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 634.2595999594778,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00059",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 630.2273999899626,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00058",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 628.8263001479208,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "zhaoli",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 635.3903999552131,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00061",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 627.7783999685198,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "zhengjie",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 638.6134000495076,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00068",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 647.5935999769717,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "lintao",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 688.6036000214517,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00076",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 662.9790000151843,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00069",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 669.319000095129,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00067",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 666.7220001108944,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00065",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 686.8400999810547,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00072",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 664.1500000841916,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00170",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 633.7911000009626,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00087",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 669.7444999590516,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    },
+    {
+      "user_account": "stress_user_00082",
+      "status_code": 200,
+      "response_code": 50000,
+      "elapsed_ms": 674.5710000395775,
+      "error": "\r\n### Error updating database.  Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\r\n### The error may exist in com/spy/server/mapper/CouponOrderMapper.java (best guess)\r\n### The error may involve com.spy.server.mapper.CouponOrderMapper.insert-Inline\r\n### The error occurred while setting parameters\r\n### SQL: INSERT INTO coupon_order  ( orderNo, userId, shopId, couponId, totalAmount, payAmount, status )  VALUES (  ?, ?, ?, ?, ?, ?, ?  )\r\n### Cause: java.sql.SQLException: Field 'payType' doesn't have a default value\n; Field 'payType' doesn't have a default value"
+    }
+  ]
+}

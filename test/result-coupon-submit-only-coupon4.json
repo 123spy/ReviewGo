@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "label": "coupon-submit-only-coupon4",
+    "coupon_id": 4,
+    "shop_id": 4,
+    "initial_stock": 104,
+    "final_stock": 6,
+    "initial_order_total": -1,
+    "final_order_total": -1,
+    "total_requests": 204,
+    "success_requests": 142,
+    "failed_requests": 62,
+    "avg_ms": 6585.066692151504,
+    "p50_ms": 7075.49309998285,
+    "p95_ms": 10015.474374918267,
+    "p99_ms": 10017.546040059533,
+    "max_ms": 10035.268400097266,
+    "min_ms": 145.49030014313757,
+    "throughput_rps": 19.728267676402883,
+    "duration_s": 10.340492299990728
+  },
+  "params": {
+    "base_url": "http://127.0.0.1:8080",
+    "context_path": "/api",
+    "coupon_id": 4,
+    "concurrency": 200,
+    "requests": null,
+    "extra_requests": 100,
+    "max_users": 450,
+    "timeout": 10.0,
+    "label": "coupon-submit-only-coupon4"
+  },
+  "errors": [
+    {
+      "user_account": "stress_user_00070",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10002.817500149831,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00096",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10015.695899957791,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00095",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10012.127000140026,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00197",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10007.267500041053,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00185",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10008.685100125149,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00187",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10008.316199993715,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00190",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10002.479299902916,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00181",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10002.096199896187,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00199",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10001.668500015512,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00213",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10003.002099925652,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00223",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10005.417899927124,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00201",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10013.534299796447,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00233",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10012.759499950334,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00198",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10011.739100096747,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00217",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10011.31400000304,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00241",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10005.436700070277,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00224",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10015.467999968678,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00206",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10006.68410002254,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00219",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10013.798299944028,
+      "error": "timed out"
+    },
+    {
+      "user_account": "stress_user_00230",
+      "status_code": 0,
+      "response_code": null,
+      "elapsed_ms": 10016.632300103083,
+      "error": "timed out"
+    }
+  ]
+}

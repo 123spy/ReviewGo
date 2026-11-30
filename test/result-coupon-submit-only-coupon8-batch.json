@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "label": "coupon-submit-only-coupon8-batch",
+    "coupon_id": 8,
+    "shop_id": 8,
+    "initial_stock": 108,
+    "final_stock": 0,
+    "initial_order_total": -1,
+    "final_order_total": -1,
+    "total_requests": 208,
+    "success_requests": 108,
+    "failed_requests": 100,
+    "avg_ms": 6614.277715857427,
+    "p50_ms": 8395.212700008415,
+    "p95_ms": 8861.33674508892,
+    "p99_ms": 8873.721973930951,
+    "max_ms": 8876.963899936527,
+    "min_ms": 64.6955999545753,
+    "throughput_rps": 23.258645350316563,
+    "duration_s": 8.942911199992523
+  },
+  "params": {
+    "base_url": "http://127.0.0.1:8080",
+    "context_path": "/api",
+    "coupon_id": 8,
+    "concurrency": 200,
+    "requests": null,
+    "extra_requests": 100,
+    "max_users": 450,
+    "timeout": 10.0,
+    "label": "coupon-submit-only-coupon8-batch"
+  },
+  "errors": [
+    {
+      "user_account": "lintao",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8811.490299878642,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "sunpeng",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8813.126399880275,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "zhoumin",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8815.547400154173,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "wugang",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8816.87179999426,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "zhaoli",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8818.781999871135,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "liuwei",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8820.320199942216,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "wangxiaoming",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8825.349499937147,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "zhangsan",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8827.981800073758,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00260",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8311.82840000838,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00255",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8407.615799922496,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00268",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8483.140300028026,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00271",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8548.850500024855,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00241",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8592.049600090832,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00243",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8646.886000176892,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00256",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8706.130800070241,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00248",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8726.76180000417,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00247",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8733.363999985158,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00213",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8735.235100146383,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00242",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8735.13099993579,
+      "error": "已经卖完"
+    },
+    {
+      "user_account": "stress_user_00235",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 8739.59709983319,
+      "error": "已经卖完"
+    }
+  ]
+}

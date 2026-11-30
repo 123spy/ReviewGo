@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "label": "coupon11-after-mq-fix",
+    "coupon_id": 11,
+    "shop_id": 11,
+    "initial_stock": 107,
+    "final_stock": 105,
+    "initial_order_total": -1,
+    "final_order_total": -1,
+    "total_requests": 207,
+    "success_requests": 107,
+    "failed_requests": 100,
+    "avg_ms": 329.0048608565388,
+    "p50_ms": 309.6342000644654,
+    "p95_ms": 613.7225599726662,
+    "p99_ms": 663.8868980295956,
+    "max_ms": 671.5924998279661,
+    "min_ms": 8.743500104174018,
+    "throughput_rps": 286.4167480430524,
+    "duration_s": 0.7227230998687446
+  },
+  "params": {
+    "base_url": "http://127.0.0.1:8080",
+    "context_path": "/api",
+    "coupon_id": 11,
+    "concurrency": 200,
+    "requests": null,
+    "extra_requests": 100,
+    "max_users": 500,
+    "timeout": 5.0,
+    "label": "coupon11-after-mq-fix"
+  },
+  "errors": [
+    {
+      "user_account": "zhangsan",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 221.17760009132326,
+      "error": "不可重复抢购"
+    },
+    {
+      "user_account": "stress_user_00179",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 327.59270002134144,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00180",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 331.7885999567807,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00171",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 336.93220000714064,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00150",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 339.1673997975886,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00174",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 348.51610008627176,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00181",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 348.9121999591589,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00169",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 350.2817000262439,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00163",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 354.8970001284033,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00187",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 359.84329995699227,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00198",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 363.53940004482865,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00158",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 370.63780007883906,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00166",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 379.25140000879765,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00147",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 379.4419001787901,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00173",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 380.73979993350804,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00148",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 384.127400116995,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00168",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 388.206799980253,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00161",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 392.3739001620561,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00157",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 397.25939999334514,
+      "error": "商品库存不足"
+    },
+    {
+      "user_account": "stress_user_00172",
+      "status_code": 200,
+      "response_code": 40000,
+      "elapsed_ms": 401.51809994131327,
+      "error": "商品库存不足"
+    }
+  ]
+}
